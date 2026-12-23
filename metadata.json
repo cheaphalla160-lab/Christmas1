@@ -1,0 +1,6 @@
+{
+  "name": "Santa Word Sling - 圣诞单词弹弓乐园",
+  "description": "An interactive Angry Birds-style Santa slingshot game helping young English learners listen, aim, hit, and read aloud Christmas gift, Christmas candle, Christmas tree, and Christmas cake with cheerful music and a classroom leaderboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
